@@ -1,16 +1,24 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="night">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Lovjyot Singh — Software Engineer</title>
   <meta name="description" content="Software engineer in Delhi NCR. Explore Lovjyot Singh’s ticket booking system, collaborative editor, webhook inspector, spreadsheet engine and interview practice app.">
-  <meta name="theme-color" content="#f7f6f1">
+  <meta name="theme-color" content="#161615">
+  <script>
+    try {
+      if (localStorage.getItem('ls-theme') === 'day') {
+        document.documentElement.dataset.theme = 'day'
+        document.querySelector('meta[name=theme-color]').content = '#f7f6f1'
+      }
+    } catch {}
+  </script>
   <meta property="og:title" content="Lovjyot Singh — Software Engineer">
   <meta property="og:type" content="website">
   <meta property="og:description" content="Explore five software projects through working demos, source code and a ticketing load test with 10,000 simulated buyers.">
   <meta property="og:url" content="https://lovjyotsingh.github.io/">
-  <meta property="og:image" content="https://lovjyotsingh.github.io/assets/preview.jpg">
+  <meta property="og:image" content="https://lovjyotsingh.github.io/assets/preview.jpg?v=6">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Lovjyot Singh, Software Engineer, with a miniature retro computer">
@@ -20,10 +28,9 @@
   <link rel="preload" href="assets/studio/15.webp" as="image">
   <link rel="stylesheet" href="demos.css?v=3">
   <link rel="stylesheet" href="site.css?v=5">
-  <script>try { if (localStorage.getItem('ls-theme') === 'night') document.documentElement.dataset.theme='night' } catch {}</script>
   <script defer src="demos.js?v=3"></script>
   <script defer src="buyers.js?v=3"></script>
-  <script defer src="site.js?v=5"></script>
+  <script defer src="site.js?v=6"></script>
   <script defer src="studio.js?v=5"></script>
 </head>
 <body id="top">
@@ -32,7 +39,7 @@
     <a class="brand" href="#top" aria-label="Lovjyot Singh, home"><svg viewBox="0 0 52 40" aria-hidden="true"><path d="M7 5h9l-6 23h10l-2 7H0zm22 0h21l-2 7H31l-1 4h12q6 0 4 7l-2 7q-1 5-7 5H21l2-7h13l1-5H25q-6 0-4-7l2-6q1-5 6-5"/><circle cx="48.5" cy="32" r="3.4"/></svg></a>
     <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
     <div class="tools">
-      <button id="theme" aria-label="Dark mode" aria-pressed="false" type="button">
+      <button id="theme" aria-label="Dark mode" aria-pressed="true" type="button">
         <svg viewBox="0 0 24 24" aria-hidden="true" class="moon"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg>
         <svg viewBox="0 0 24 24" aria-hidden="true" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
       </button>

@@ -6,6 +6,7 @@
   function updateTheme(dark) {
     html.dataset.theme = dark ? 'night' : 'day'
     theme.setAttribute('aria-pressed',String(dark))
+    theme.title = dark ? 'Switch to light mode' : 'Switch to dark mode'
     $('meta[name=theme-color]').content = dark ? '#161615' : '#f7f6f1'
   }
   updateTheme(html.dataset.theme==='night')
