@@ -5,41 +5,208 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Lovjyot Singh — Software Engineer</title>
   <meta name="description" content="Software engineer in Delhi NCR. Explore Lovjyot Singh’s ticket booking system, collaborative editor, webhook inspector, spreadsheet engine and interview practice app.">
-  <meta name="theme-color" content="#06080d">
+  <meta name="theme-color" content="#f7f6f1">
   <meta property="og:title" content="Lovjyot Singh — Software Engineer">
   <meta property="og:type" content="website">
   <meta property="og:description" content="Explore five software projects through working demos, source code and a ticketing load test with 10,000 simulated buyers.">
   <meta property="og:url" content="https://lovjyotsingh.github.io/">
-  <meta property="og:image" content="https://lovjyotsingh.github.io/assets/surge.png">
-  <link rel="icon" href="assets/ls.svg">
+  <meta property="og:image" content="https://lovjyotsingh.github.io/assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lovjyot Singh, Software Engineer, with a miniature retro computer">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/ls.svg?v=5">
   <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="demos.css?v=2">
-  <link rel="stylesheet" href="site.css?v=2">
-  <script defer src="site.js?v=2"></script>
-  <script defer src="buyers.js?v=2"></script>
-  <script defer src="demos.js?v=2"></script>
+  <link rel="preload" href="assets/studio/15.webp" as="image">
+  <link rel="stylesheet" href="demos.css?v=3">
+  <link rel="stylesheet" href="site.css?v=5">
+  <script>try { if (localStorage.getItem('ls-theme') === 'night') document.documentElement.dataset.theme='night' } catch {}</script>
+  <script defer src="demos.js?v=3"></script>
+  <script defer src="buyers.js?v=3"></script>
+  <script defer src="site.js?v=5"></script>
+  <script defer src="studio.js?v=5"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap">
-    <a class="brand" href="#top" aria-label="Lovjyot Singh, home"><img src="assets/ls.svg" width="47" height="38" alt=""></a>
+    <a class="brand" href="#top" aria-label="Lovjyot Singh, home"><svg viewBox="0 0 52 40" aria-hidden="true"><path d="M7 5h9l-6 23h10l-2 7H0zm22 0h21l-2 7H31l-1 4h12q6 0 4 7l-2 7q-1 5-7 5H21l2-7h13l1-5H25q-6 0-4-7l2-6q1-5 6-5"/><circle cx="48.5" cy="32" r="3.4"/></svg></a>
     <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-    <a class="resume" href="Lovjyot_Singh_Resume.pdf" target="_blank" rel="noopener">Resume <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+    <div class="tools">
+      <button id="theme" aria-label="Dark mode" aria-pressed="false" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="moon"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+      <a class="resume" href="Lovjyot_Singh_Resume.pdf" target="_blank" rel="noopener">Resume <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+    </div>
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="name">
       <div class="identity">
-        <p class="available"><span></span> Available for work</p>
-        <h1 id="name" translate="no">Lovjyot<br>Singh<span>.</span></h1>
+        <p class="available"><span></span>Available for work</p>
+        <h1 id="name" translate="no">Lovjyot<br>Singh<svg viewBox="0 0 64 64" aria-hidden="true" class="star"><path d="M32 0v64M0 32h64M9.4 9.4l45.2 45.2M9.4 54.6 54.6 9.4"/></svg></h1>
         <p class="role">Software Engineer</p>
         <p class="lead">I build web apps for the moments when everyone clicks at once, from ticket drops to shared workspaces.</p>
         <div class="actions">
-          <a class="cta" href="#work">Explore work <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a class="cta" href="#work">View work <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
           <a class="social" aria-label="GitHub" href="https://github.com/LovjyotSingh"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
-<a class="social" aria-label="LinkedIn" href="https://linkedin.com/in/lovjyotsingh"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+          <a class="social" aria-label="LinkedIn" href="https://linkedin.com/in/lovjyotsingh"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
         </div>
       </div>
-      <figure class="scene">
+      <div class="studio">
+        <div class="machine">
+          <button class="computer" type="button" aria-label="Start the project computer" aria-describedby="keys">
+            <img src="assets/studio/15.webp" id="model" width="1600" height="1440" fetchpriority="high" alt="A miniature retro computer with an orange floppy disk">
+            <span class="crt" aria-hidden="true">
+              <canvas width="480" height="324" id="display"></canvas>
+            </span>
+          </button>
+          <svg class="scribble" viewBox="0 0 162 116" aria-hidden="true">
+            <g transform="translate(8,18) rotate(-10)" stroke-width="3.1">
+              <path d="M15 19c2-10-13-4-13 6 0 7 9 6 18-2M20 24C38-9 24-1 20 18s6 13 13 3M35 15c-7 20 2 16 9 7M38 8l1-2M56 18c2-10-13-3-13 7 0 6 7 6 15-1M58 30 67 3m-6 18c13-13 19-3 2 1l10 9"/>
+              <path d="m87 15-3 14c15-24 10-10 9 0 13-21 11-12 10-6-1 10 6 6 10-1m0 1c15 0 12-13 4-7-7 5-9 22 10 9m7-5 7-19m-9 27-.4 1"/>
+            </g>
+            <path stroke-width="2.6" d="M64 60q-4 35 57 35m-17-12 19 12-19 10"/>
+          </svg>
+        </div>
+        <div class="console" role="group" aria-label="Project controls" hidden>
+          <button type="button" id="prev" aria-label="Previous project"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 12H5l6-6m-6 6 6 6"/></svg></button>
+          <button id="launch" type="button" aria-haspopup="dialog">Open demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></button>
+          <button type="button" id="next" aria-label="Next project"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14l-6-6m6 6-6 6"/></svg></button>
+          <button class="reset" id="reset" type="button" aria-label="Reset computer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8 8 0 1 1 1 6"/></svg></button>
+        </div>
+        <p class="sr" id="keys">Press Enter to start. Use the left and right arrow keys to change projects, Enter to open a demo and Escape to reset. Drag or hold Shift and use the arrow keys to rotate.</p>
+        <p class="sr" id="live" aria-live="polite"></p>
+      </div>
+    </section>
+    <section class="wrap" id="work">
+      <div class="section-title"><h2>Selected work<sup>05</sup></h2>
+        <div class="views" role="group" aria-label="Work layout">
+          <button type="button" data-view="gallery" aria-label="Gallery view" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button>
+          <button type="button" data-view="list" aria-label="List view" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+        </div>
+      </div>
+      <div class="projects" data-layout="gallery">
+      <article class="project" id="surge">
+          <button class="art" type="button" data-show="surge" aria-label="Surge — Rotate the venue and pick adjacent seats" aria-haspopup="dialog">
+            <span class="product"><img src="assets/surge.png" width="1440" height="1050" loading="lazy" alt="Surge 3D stage and four selected seats in row B"></span>
+            <span class="badge" aria-hidden="true"><span class="stub"><b>SURGE</b><span>Admit one</span><i></i><small>Row B &nbsp; Seat 11</small></span></span>
+            <span class="tour">Watch demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
+          </button>
+          <div class="project-copy">
+            <div class="project-title"><h3>Surge</h3><span>Ticket booking</span></div>
+            <p>A flash-sale ticketing platform with a rotatable 3D seating plan. In a local load test, 10,000 simulated buyers competed for 500 seats. All 500 sold with zero double bookings.</p>
+            <p class="stack">Java · Spring Boot · Redis · Kafka · React</p>
+            <div class="links">
+              <button data-show="surge" type="button" aria-haspopup="dialog">Watch demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
+              <a href="https://github.com/LovjyotSingh/Surge/blob/main/docs/DESIGN.md">Design<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+              <a href="https://github.com/LovjyotSingh/Surge">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+            </div>
+          </div>
+      </article>
+      <article class="project" id="hooklens">
+          <button class="art" type="button" data-show="hooklens" aria-label="Hooklens — Inspect a live webhook" aria-haspopup="dialog">
+            <span class="product"><img src="assets/hooklens.jpg" width="800" height="500" alt="Hooklens dashboard with four captured webhooks and a Stripe payment_intent.succeeded event open as formatted JSON." loading="lazy" decoding="async"></span>
+            <span class="badge" aria-hidden="true"><span class="signal">POST &nbsp;/hook <b>200 OK</b></span></span>
+            <span class="tour">Try demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
+          </button>
+          <div class="project-copy">
+            <div class="project-title"><h3>Hooklens</h3><span>Webhook inspector</span></div>
+            <p>Capture incoming webhooks, check provider signatures and replay requests to find out why an integration broke.</p>
+            <p class="stack">Python · FastAPI · PostgreSQL · React</p>
+            <div class="links">
+              <button data-show="hooklens" type="button" aria-haspopup="dialog">Try demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
+              <a href="https://hooklens-black.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+              <a href="https://github.com/LovjyotSingh/Hooklens">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+            </div>
+          </div>
+      </article>
+      <article class="project" id="syncflow">
+          <button class="art" type="button" data-show="syncflow" aria-label="SyncFlow — Edit a shared document offline" aria-haspopup="dialog">
+            <span class="product"><img src="assets/syncflow.jpg" width="800" height="510" alt="SyncFlow home page with the headline: write together, in sync." loading="lazy" decoding="async"></span>
+            <span class="badge" aria-hidden="true"><span class="peer">Riya</span></span>
+            <span class="tour">Try demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
+          </button>
+          <div class="project-copy">
+            <div class="project-title"><h3>SyncFlow</h3><span>Collaborative editor</span></div>
+            <p>A shared block editor that lets teammates keep writing offline. Their edits merge when they reconnect.</p>
+            <p class="stack">Next.js · TypeScript · Yjs · PostgreSQL</p>
+            <div class="links">
+              <button data-show="syncflow" type="button" aria-haspopup="dialog">Try demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
+              <a href="https://syncflow-sss.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+              <a href="https://github.com/LovjyotSingh/SyncFlow">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+            </div>
+          </div>
+      </article>
+      <article class="project" id="gridline">
+          <button class="art" type="button" data-show="gridline" aria-label="Gridline — Change a target and recalculate the sheet" aria-haspopup="dialog">
+            <span class="product"><img src="assets/gridline.jpg" width="800" height="500" alt="Gridline showing a quarterly sales sheet, with the formula =SUM(B2:D2) selected and its range outlined." loading="lazy" decoding="async"></span>
+            <span class="badge" aria-hidden="true"><span class="formula">ƒx &nbsp;=SUM(B2:D2)</span></span>
+            <span class="tour">Try demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
+          </button>
+          <div class="project-copy">
+            <div class="project-title"><h3>Gridline</h3><span>Spreadsheet engine</span></div>
+            <p>A spreadsheet built from scratch. A formula parser and dependency graph update just the cells affected by an edit.</p>
+            <p class="stack">TypeScript · React · Pratt parser</p>
+            <div class="links">
+              <button data-show="gridline" type="button" aria-haspopup="dialog">Try demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
+              <a href="https://gridline-pearl.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+              <a href="https://github.com/LovjyotSingh/Gridline">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+            </div>
+          </div>
+      </article>
+      <article class="project" id="offerforge">
+          <button class="art" type="button" data-show="offerforge" aria-label="OfferForge AI — Compare two sample answers" aria-haspopup="dialog">
+            <span class="product"><img src="assets/offerforge.jpg" width="800" height="503" alt="OfferForge AI home page with the headline: interviews that feel real." loading="lazy" decoding="async"></span>
+            <span class="badge" aria-hidden="true"><span class="score">85<small>/100</small></span></span>
+            <span class="tour">Try demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
+          </button>
+          <div class="project-copy">
+            <div class="project-title"><h3>OfferForge AI</h3><span>Interview practice</span></div>
+            <p>Practice a role-specific interview, then compare answers and see how each one scores against the rubric.</p>
+            <p class="stack">React · Node.js · Gemini · OpenRouter</p>
+            <div class="links">
+              <button data-show="offerforge" type="button" aria-haspopup="dialog">Try demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
+              <a href="https://offer-forge-ai.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+              <a href="https://github.com/LovjyotSingh/OfferForge-AI">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+            </div>
+          </div>
+      </article>
+      </div>
+    </section>
+    <section class="wrap" id="about">
+      <div><h2>About me</h2><a class="text-link" href="Lovjyot_Singh_Resume.pdf" target="_blank" rel="noopener">Read my resume <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a></div>
+      <div>
+        <p class="about-intro">I’m Lovjyot, a software engineer based in Faridabad, India. I like working on the parts of a product that have to stay in sync.</p>
+        <p>Who gets the last ticket when two buyers click at once? What happens to your edits when you lose your connection? I built Surge and SyncFlow to explore those questions, from the interface down to the database.</p>
+        <dl>
+          <div><dt>Education</dt><dd>B.Tech in Computer Science &amp; Engineering<br>USICT, Guru Gobind Singh Indraprastha University<br>2022–2026</dd></div>
+          <div><dt>Training</dt><dd>IBM Web Development Program<br>Front-End Engineering Track, 2025</dd></div>
+          <div><dt>Core tools</dt><dd>Java, Python, TypeScript, React, Next.js, Spring Boot, Node.js, FastAPI, PostgreSQL, Redis and Docker</dd></div>
+          <div><dt>Problem solving</dt><dd><a class="text-link" href="https://github.com/LovjyotSingh/Leetcode">200+ algorithm problems solved <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a></dd></div>
+        </dl>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="wrap"><p class="available"><span></span> Available to join immediately</p>
+      <h2>Let’s talk<span>.</span></h2>
+      <p>I’m open to full-time software engineering roles.</p>
+      <div class="email"><a id="addr" href="mailto:lovjyotsinghofficial@gmail.com">lovjyotsinghofficial@gmail.com</a>
+        <button id="copyMail" type="button" aria-label="Copy email address"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg></button>
+      </div>
+      <div class="actions"><a class="social" aria-label="GitHub" href="https://github.com/LovjyotSingh"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+<a class="social" aria-label="LinkedIn" href="https://linkedin.com/in/lovjyotsingh"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a><a class="text-link" href="Lovjyot_Singh_Resume.pdf">Resume <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a></div>
+    </div>
+      <button type="button" class="key" id="mailKey" title="Copy email" aria-label="Copy email to clipboard"><img src="assets/studio/enter.webp" alt="" width="1100" height="770" loading="lazy"></button>
+    </section>
+    </main>
+  <footer class="wrap"><small>© Lovjyot Singh</small><a href="#top">Back to top ↑</a></footer>
+  <div class="toast" id="toast" role="status"></div>
+    <dialog class="demo try" id="surge-demo" aria-labelledby="surge-title">
+      <div class="bar-head"><h2 id="surge-title">Surge</h2><button type="button" class="exit" aria-label="Close Surge demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+      <div class="contents">
+        <div class="modes" role="group" aria-label="Surge demo"><button type="button" aria-pressed="true" aria-controls="walkthrough">Walkthrough</button><button type="button" aria-pressed="false" aria-controls="test-view">Load test</button></div>
+          <div id="walkthrough"><div class="ex"><video controls muted playsinline preload="none" poster="assets/surge.png" aria-label="Silent demo of Surge event browsing and seat selection" aria-describedby="walk"><source src="assets/surge-preview.mp4" type="video/mp4"></video><p id="walk" class="ex-note">The 30-second walkthrough shows the 3D venue, four adjacent seats, a five-minute hold and the local load test. <a href="assets/surge-preview.mp4">Open video</a></p></div></div>
+          <div id="test-view" hidden><figure class="scene">
         <canvas id="crowd" width="680" height="565" tabindex="0" aria-label="Surge load test illustration. Drag or use the arrow keys to rotate the buyers." aria-describedby="explanation"></canvas>
         <figcaption>
           <div class="controls" hidden>
@@ -48,83 +215,34 @@
               <span>10,000 users</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9h16l-4-4M20 15H4l4 4"/></svg><span>500 seats</span>
             </button>
           </div>
-          <a href="#surge">Surge load test</a> <span id="explanation" aria-live="polite">Each dot represents one simulated buyer.</span>
+          <span id="explanation" aria-live="polite">Each dot represents one simulated buyer.</span>
         </figcaption>
-      </figure>
-    </section>
-    <section class="wrap" id="work">
-      <div class="section-title"><h2>Selected work</h2><a class="text-link" href="https://github.com/LovjyotSingh">GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a></div>
-
-      <article id="surge" class="project">
-        <div class="project-body">
-          <div class="copy">
-            <p class="kind">Ticket booking</p>
-            <h3>Surge</h3>
-            <p>I built a ticketing system for flash sales. In a load test, 10,000 simulated buyers competed for 500 seats. All 500 sold, with zero double bookings.</p>
-            <p class="stack">Java · Spring Boot · Redis · Kafka · React</p>
-            <div class="links">
+      </figure></div>
+        <p class="tech">Redis places an atomic hold on a seat. A unique constraint in MySQL keeps two orders from buying it. In the <a href="https://github.com/LovjyotSingh/Surge#phase-2-the-10000-buyer-load-test">load test</a>, the system processed 96,075 requests and recorded one buyer error. The demo below shows how people choose seats together.</p>
+        <div class="links">
               <a href="https://github.com/LovjyotSingh/Surge/blob/main/docs/DESIGN.md">Design doc<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
               <a href="https://github.com/LovjyotSingh/Surge">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
             </div>
-          </div>
-          <button type="button" class="screen" aria-controls="surge-demo" aria-expanded="false" aria-label="Watch the booking flow">
-            <img src="assets/surge.png" width="1440" height="1050" loading="lazy" alt="Surge 3D stage and four selected seats in row B">
-            <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z" fill="currentColor"/></svg></span>
-          </button>
-        </div>
-        <details class="try" id="surge-demo">
-          <summary>Watch the booking flow<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
-          <p class="tech">Redis places an atomic hold on a seat. A unique constraint in MySQL keeps two orders from buying it. In the <a href="https://github.com/LovjyotSingh/Surge#phase-2-the-10000-buyer-load-test">load test</a>, the system processed 96,075 requests and recorded one buyer error. The demo below shows how people choose seats together.</p>
-          <div class="ex"><video controls muted playsinline preload="none" poster="assets/surge.png" aria-label="Silent demo of Surge event browsing and seat selection" aria-describedby="walk"><source src="assets/surge.mp4" type="video/mp4"></video><p id="walk" class="ex-note">The walkthrough opens Punjabi Pop Night, rotates the 3D seating plan and selects four neighboring seats in row B. <a href="assets/surge.mp4">Open video</a></p></div>
-        </details>
-      </article>
-      <article id="hooklens" class="project">
-        <div class="project-body">
-          <div class="copy">
-            <p class="kind">Webhook inspector</p>
-            <h3>Hooklens</h3>
-            <p>I built Hooklens to see exactly what a webhook delivered. It captures the request, checks its signature and lets you replay it against a test endpoint.</p>
-            <p class="stack">Python · FastAPI · PostgreSQL · React</p>
-            <div class="links">
-              <a href="https://hooklens-black.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
-              <a href="https://github.com/LovjyotSingh/Hooklens">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
-            </div>
-          </div>
-          <button type="button" class="screen" aria-controls="hooklens-demo" aria-expanded="false" aria-label="Try the inspector">
-            <img src="assets/hooklens.jpg" width="800" height="500" alt="Hooklens dashboard with four captured webhooks and a Stripe payment_intent.succeeded event open as formatted JSON." loading="lazy" decoding="async">
-            <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z" fill="currentColor"/></svg></span>
-          </button>
-        </div>
-        <details class="try" id="hooklens-demo">
-          <summary>Try the inspector<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
-          <p class="tech">Signature checks cover GitHub, Stripe, Slack and Shopify. For replays, the server checks every address returned by DNS and pins the connection to the verified IP.</p>
-          <div class="ex">
+      </div>
+    </dialog>
+    <dialog class="demo try" id="hooklens-demo" aria-labelledby="hooklens-title">
+      <div class="bar-head"><h2 id="hooklens-title">Hooklens</h2><button type="button" class="exit" aria-label="Close Hooklens demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+      <div class="contents">
+        <div class="ex">
             <iframe class="embed" data-src="https://hooklens-black.vercel.app/" title="Hooklens, a working webhook inspector" loading="lazy" allow="clipboard-write"></iframe>
             <p class="ex-note">Create a hook and send a test request to inspect its headers and body. Use sample data in this live demo.</p>
           </div>
-        </details>
-      </article>
-      <article id="syncflow" class="project">
-        <div class="project-body">
-          <div class="copy">
-            <p class="kind">Collaborative editor</p>
-            <h3>SyncFlow</h3>
-            <p>Two people can edit one document, lose their connection and keep writing. When they reconnect, their changes merge.</p>
-            <p class="stack">Next.js · TypeScript · Yjs · PostgreSQL</p>
-            <div class="links">
-              <a href="https://syncflow-sss.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
-              <a href="https://github.com/LovjyotSingh/SyncFlow">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+        <p class="tech">Signature checks cover GitHub, Stripe, Slack and Shopify. For replays, the server checks every address returned by DNS and pins the connection to the verified IP.</p>
+        <div class="links">
+              <a href="https://hooklens-black.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+              <a href="https://github.com/LovjyotSingh/Hooklens">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
             </div>
-          </div>
-          <button type="button" class="screen" aria-controls="syncflow-demo" aria-expanded="false" aria-label="Edit with a simulated teammate">
-            <img src="assets/syncflow.jpg" width="800" height="510" alt="SyncFlow home page with the headline: write together, in sync." loading="lazy" decoding="async">
-            <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z" fill="currentColor"/></svg></span>
-          </button>
-        </div>
-        <details class="try" id="syncflow-demo">
-          <summary>Edit with a simulated teammate<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
-          <p class="tech">I wrote a Yjs provider that exchanges updates over HTTP. An append-only Postgres log keeps changes available to teammates who come back online.</p>
-          <div class="ex" id="sfEx">
+      </div>
+    </dialog>
+    <dialog class="demo try" id="syncflow-demo" aria-labelledby="syncflow-title">
+      <div class="bar-head"><h2 id="syncflow-title">SyncFlow</h2><button type="button" class="exit" aria-label="Close SyncFlow demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+      <div class="contents">
+        <div class="ex" id="sfEx">
             <div class="ex-body">
               <div class="ctrl-row">
                 <span class="label wide">Your connection</span>
@@ -148,55 +266,31 @@
             </div>
             <p class="ex-note">Type in your pane while Riya edits hers. Go offline, make a change and reconnect to see the two copies merge. This is a local simulation.</p>
           </div>
-        </details>
-      </article>
-      <article id="gridline" class="project">
-        <div class="project-body">
-          <div class="copy">
-            <p class="kind">Spreadsheet engine</p>
-            <h3>Gridline</h3>
-            <p>I built the grid, formula parser and calculation engine from scratch. Change a value and only the cells that depend on it recalculate.</p>
-            <p class="stack">TypeScript · React · Pratt parser</p>
-            <div class="links">
-              <a href="https://gridline-pearl.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
-              <a href="https://github.com/LovjyotSingh/Gridline">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+        <p class="tech">I wrote a Yjs provider that exchanges updates over HTTP. An append-only Postgres log keeps changes available to teammates who come back online.</p>
+        <div class="links">
+              <a href="https://syncflow-sss.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+              <a href="https://github.com/LovjyotSingh/SyncFlow">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
             </div>
-          </div>
-          <button type="button" class="screen" aria-controls="gridline-demo" aria-expanded="false" aria-label="Try the spreadsheet">
-            <img src="assets/gridline.jpg" width="800" height="500" alt="Gridline showing a quarterly sales sheet, with the formula =SUM(B2:D2) selected and its range outlined." loading="lazy" decoding="async">
-            <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z" fill="currentColor"/></svg></span>
-          </button>
-        </div>
-        <details class="try" id="gridline-demo">
-          <summary>Try the spreadsheet<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
-          <p class="tech">The virtualized grid renders only visible cells. A dependency graph orders calculations and detects circular references.</p>
-          <div class="ex">
+      </div>
+    </dialog>
+    <dialog class="demo try" id="gridline-demo" aria-labelledby="gridline-title">
+      <div class="bar-head"><h2 id="gridline-title">Gridline</h2><button type="button" class="exit" aria-label="Close Gridline demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+      <div class="contents">
+        <div class="ex">
             <iframe class="embed" data-src="https://gridline-pearl.vercel.app/?embed" title="Gridline, a working spreadsheet" loading="lazy"></iframe>
             <p class="ex-note">Change the target in B10 to see dependent cells update. Try adding 10,000 rows.</p>
           </div>
-        </details>
-      </article>
-      <article id="offerforge" class="project">
-        <div class="project-body">
-          <div class="copy">
-            <p class="kind">Interview practice</p>
-            <h3>OfferForge AI</h3>
-            <p>Pick a role and a level, answer questions and get feedback on each answer. The report shows where the score came from and what to practice next.</p>
-            <p class="stack">React · Node.js · Gemini · OpenRouter</p>
-            <div class="links">
-              <a href="https://offer-forge-ai.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
-              <a href="https://github.com/LovjyotSingh/OfferForge-AI">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+        <p class="tech">The virtualized grid renders only visible cells. A dependency graph orders calculations and detects circular references.</p>
+        <div class="links">
+              <a href="https://gridline-pearl.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+              <a href="https://github.com/LovjyotSingh/Gridline">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
             </div>
-          </div>
-          <button type="button" class="screen" aria-controls="offerforge-demo" aria-expanded="false" aria-label="Compare sample answers">
-            <img src="assets/offerforge.jpg" width="800" height="503" alt="OfferForge AI home page with the headline: interviews that feel real." loading="lazy" decoding="async">
-            <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6Z" fill="currentColor"/></svg></span>
-          </button>
-        </div>
-        <details class="try" id="offerforge-demo">
-          <summary>Compare sample answers<svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
-          <p class="tech">The server tracks each round and accepts a single submission per question. Seven interview tracks combine coding, systems and behavioral questions.</p>
-          <div class="ex">
+      </div>
+    </dialog>
+    <dialog class="demo try" id="offerforge-demo" aria-labelledby="offerforge-title">
+      <div class="bar-head"><h2 id="offerforge-title">OfferForge AI</h2><button type="button" class="exit" aria-label="Close OfferForge AI demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+      <div class="contents">
+        <div class="ex">
             <div class="ex-body">
               <div class="ctrl-row">
                 <span class="label">Role</span>
@@ -228,34 +322,12 @@
             </div>
             <p class="ex-note">Sample answers and scores illustrate the rubric. The live app grades your own answers.</p>
           </div>
-        </details>
-      </article>
-    </section>
-    <section class="wrap" id="about">
-      <h2>About me</h2>
-      <div>
-        <p class="about-intro">I’m a software engineer based in Faridabad, Delhi NCR. My favorite problems start with a simple question about what happens when two people use the same app.</p>
-        <p>In Surge, who gets the last seat if both buyers click at once? In SyncFlow, how do you keep both writers’ edits when one loses their connection? I work across the interface, API and database to make those interactions predictable.</p>
-        <dl>
-          <div><dt>Education</dt><dd>B.Tech in Computer Science &amp; Engineering<br>USICT, Guru Gobind Singh Indraprastha University<br>2022–2026</dd></div>
-          <div><dt>Training</dt><dd>IBM Web Development Program<br>Front-End Engineering Track, 2025</dd></div>
-          <div><dt>Core tools</dt><dd>Java, Python, TypeScript, React, Next.js, Spring Boot, Node.js, FastAPI, PostgreSQL, Redis and Docker</dd></div>
-          <div><dt>Problem solving</dt><dd><a class="text-link" href="https://github.com/LovjyotSingh/Leetcode">200+ algorithm problems solved <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a></dd></div>
-        </dl>
+        <p class="tech">The server tracks each round and accepts a single submission per question. Seven interview tracks combine coding, systems and behavioral questions.</p>
+        <div class="links">
+              <a href="https://offer-forge-ai.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+              <a href="https://github.com/LovjyotSingh/OfferForge-AI">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+            </div>
       </div>
-    </section>
-    <section class="wrap" id="contact">
-      <p class="available"><span></span> Available to join immediately</p>
-      <h2>Let’s talk<span>.</span></h2>
-      <p>I’m open to full-time software engineering roles.</p>
-      <div class="email"><a id="addr" href="mailto:lovjyotsinghofficial@gmail.com">lovjyotsinghofficial@gmail.com</a>
-        <button id="copyMail" type="button" aria-label="Copy email address"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg></button>
-      </div>
-      <div class="actions"><a class="social" aria-label="GitHub" href="https://github.com/LovjyotSingh"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
-<a class="social" aria-label="LinkedIn" href="https://linkedin.com/in/lovjyotsingh"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a><a class="text-link" href="Lovjyot_Singh_Resume.pdf">Resume <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a></div>
-    </section>
-  </main>
-  <footer class="wrap"><small>© Lovjyot Singh</small><a href="#top">Back to top ↑</a></footer>
-  <div class="toast" id="toast" role="status"></div>
+    </dialog>
 </body>
 </html>

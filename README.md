@@ -4,16 +4,25 @@
 
 An interactive introduction to [Surge](https://github.com/LovjyotSingh/Surge), [Hooklens](https://github.com/LovjyotSingh/Hooklens), [SyncFlow](https://github.com/LovjyotSingh/SyncFlow), [Gridline](https://github.com/LovjyotSingh/Gridline) and [OfferForge AI](https://github.com/LovjyotSingh/OfferForge-AI).
 
-The opening graphic illustrates the Surge load test. Each dot represents one of 10,000 simulated buyers. Switch to the 500-seat view to compare supply and demand. The graphic shows aggregate counts, not individual booking traces.
+## Interactive portfolio
+
+Click the retro computer, then use the arrows to switch projects. Press Enter to open the selected demo and Escape to close it. Drag the model or use Shift and the arrow keys to change the angle. The gallery and list give direct access to the same demos.
+
+- [Surge walkthrough and load test](https://lovjyotsingh.github.io/#surge-demo)
+- [Hooklens webhook inspector](https://lovjyotsingh.github.io/#hooklens-demo)
+- [SyncFlow offline editing](https://lovjyotsingh.github.io/#syncflow-demo)
+- [Gridline spreadsheet](https://lovjyotsingh.github.io/#gridline-demo)
+- [OfferForge sample grading](https://lovjyotsingh.github.io/#offerforge-demo)
 
 ## Development
 
-Serve this folder over HTTP. GitHub Pages serves the root of the main branch without a build step.
+Serve the root folder over HTTP. GitHub Pages publishes the main branch without a build step.
 
-- Content, layout and navigation live in index.html, site.css and site.js.
-- buyers.js draws the interactive graphic. Drag it or use the arrow keys to rotate.
-- demos.js and demos.css support the embedded examples. Hooklens permits framing only on the live portfolio origin, so local previews provide a direct link.
-- assets/ contains the project media and self-hosted Geist fonts with their SIL Open Font Licenses.
+- index.html, site.css and site.js handle the site, theme, navigation and demo windows.
+- studio.js projects a live canvas onto 31 Blender views. assets/studio/projection.json stores the projected screen corners. The center image loads first. Other views load on interaction.
+- buyers.js illustrates the Surge load test inside the demo. Each dot represents one of 10,000 simulated buyers competing for 500 seats.
+- demos.js and demos.css support the inline examples. Hooklens permits framing on the published site, so a local preview provides a direct link.
+- The Geist fonts in assets/ include their SIL Open Font Licenses.
 
 ## License
 

@@ -56,7 +56,7 @@
     ['wait', 1300], ['go', '- Invite the design team'], ['type', ' ✓'],
     ['wait', 1500], ['go', ''], ['type', '\n- Book the launch call']
   ];
-  const sfA = $('#sfA'), sfMA = $('#sfMA'), sfB = $('#sfB'), sfPlay = $('#sfPlay'), sfEx = $('#sfEx'), sfDet = sfEx.closest('details');
+  const sfA = $('#sfA'), sfMA = $('#sfMA'), sfB = $('#sfB'), sfPlay = $('#sfPlay'), sfEx = $('#sfEx'), sfDet = sfEx.closest('dialog');
   let A, B, log, peers, riyaKey, aKey, aSeen, lastEdit, composing = false, sfPaused, sfDone;
 
   // demo clock: it only runs while the example is on screen, so nothing happens behind your back
