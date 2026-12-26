@@ -1,22 +1,19 @@
-# lovjyotsingh.github.io
+# Lovjyot Singh — Software Engineer
 
-Personal portfolio of **Lovjyot Singh**, frontend and full-stack engineer.
+[Portfolio](https://lovjyotsingh.github.io/) · [Resume](./Lovjyot_Singh_Resume.pdf)
 
-Live at **https://lovjyotsingh.github.io**
+An interactive introduction to [Surge](https://github.com/LovjyotSingh/Surge), [Hooklens](https://github.com/LovjyotSingh/Hooklens), [SyncFlow](https://github.com/LovjyotSingh/SyncFlow), [Gridline](https://github.com/LovjyotSingh/Gridline) and [OfferForge AI](https://github.com/LovjyotSingh/OfferForge-AI).
 
-- Featured work: [SyncFlow](https://github.com/LovjyotSingh/SyncFlow), [OfferForge AI](https://github.com/LovjyotSingh/OfferForge-AI) and [Gridline](https://github.com/LovjyotSingh/Gridline)
-- Plain HTML, CSS and JavaScript with no build step, served by GitHub Pages
+The opening graphic illustrates the Surge load test. Each dot represents one of 10,000 simulated buyers. Switch to the 500-seat view to compare supply and demand. The graphic shows aggregate counts, not individual booking traces.
 
-## Structure
+## Development
 
-```
-index.html                  the whole site
-404.html                    not-found page that redirects home
-assets/                     project screenshots
-Lovjyot_Singh_Resume.pdf    resume linked from the site
-```
+Serve this folder over HTTP. GitHub Pages serves the root of the main branch without a build step.
 
-To change something, edit `index.html` and push to `main`. GitHub Pages redeploys in about a minute.
+- Content, layout and navigation live in index.html, site.css and site.js.
+- buyers.js draws the interactive graphic. Drag it or use the arrow keys to rotate.
+- demos.js and demos.css support the embedded examples. Hooklens permits framing only on the live portfolio origin, so local previews provide a direct link.
+- assets/ contains the project media and self-hosted Geist fonts with their SIL Open Font Licenses.
 
 ## License
 
