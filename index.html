@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Lovjyot Singh — Software Engineer</title>
-  <meta name="description" content="Software engineer in Delhi NCR. Explore Lovjyot Singh’s ticket booking system, collaborative editor, webhook inspector, spreadsheet engine and interview practice app.">
+  <meta name="description" content="Software engineer in Delhi NCR. Explore Lovjyot Singh’s ticket booking system, collaborative editor, webhook inspector, spreadsheet engine, interview practice app and payment pages.">
   <meta name="theme-color" content="#161615">
   <script>
     try {
@@ -16,7 +16,7 @@
   </script>
   <meta property="og:title" content="Lovjyot Singh — Software Engineer">
   <meta property="og:type" content="website">
-  <meta property="og:description" content="Explore five software projects through working demos, source code and a ticketing load test with 10,000 simulated buyers.">
+  <meta property="og:description" content="Explore six software projects through working demos, source code and a ticketing load test with 10,000 simulated buyers.">
   <meta property="og:url" content="https://lovjyotsingh.github.io/">
   <meta property="og:image" content="https://lovjyotsingh.github.io/assets/preview.jpg?v=6">
   <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
   <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/studio/15.webp" as="image">
   <link rel="stylesheet" href="demos.css?v=3">
-  <link rel="stylesheet" href="site.css?v=6">
+  <link rel="stylesheet" href="site.css?v=7">
   <script defer src="demos.js?v=3"></script>
   <script defer src="buyers.js?v=3"></script>
   <script defer src="site.js?v=7"></script>
@@ -86,7 +86,7 @@
       </div>
     </section>
     <section class="wrap" id="work">
-      <div class="section-title"><h2>Selected work<sup>05</sup></h2>
+      <div class="section-title"><h2>Selected work<sup>06</sup></h2>
         <div class="views" role="group" aria-label="Work layout">
           <button type="button" data-view="gallery" aria-label="Gallery view" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button>
           <button type="button" data-view="list" aria-label="List view" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
@@ -128,53 +128,69 @@
           </div>
       </article>
       <article class="project" id="syncflow">
-          <button class="art" type="button" data-show="syncflow" aria-label="SyncFlow — Edit a shared document offline" aria-haspopup="dialog">
+          <button class="art" type="button" data-show="syncflow" aria-label="Watch SyncFlow — Merge edits after reconnecting" aria-haspopup="dialog">
             <span class="product"><img src="assets/syncflow.jpg" width="800" height="510" alt="SyncFlow home page with the headline: write together, in sync." loading="lazy" decoding="async"></span>
             <span class="badge" aria-hidden="true"><span class="peer">Riya</span></span>
-            <span class="tour">Try demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
+            <span class="tour">Watch demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
           </button>
           <div class="project-copy">
             <div class="project-title"><h3>SyncFlow</h3><span>Collaborative editor</span></div>
             <p>A shared block editor that lets teammates keep writing offline. Their edits merge when they reconnect.</p>
             <p class="stack">Next.js · TypeScript · Yjs · PostgreSQL</p>
             <div class="links">
-              <button data-show="syncflow" type="button" aria-haspopup="dialog">Try demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
+              <button data-show="syncflow" type="button" aria-haspopup="dialog">Watch demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
               <a href="https://syncflow-sss.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
               <a href="https://github.com/LovjyotSingh/SyncFlow">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
             </div>
           </div>
       </article>
       <article class="project" id="gridline">
-          <button class="art" type="button" data-show="gridline" aria-label="Gridline — Change a target and recalculate the sheet" aria-haspopup="dialog">
+          <button class="art" type="button" data-show="gridline" aria-label="Watch Gridline — Trace a formula and change the sales target" aria-haspopup="dialog">
             <span class="product"><img src="assets/gridline.jpg" width="800" height="500" alt="Gridline showing a quarterly sales sheet, with the formula =SUM(B2:D2) selected and its range outlined." loading="lazy" decoding="async"></span>
             <span class="badge" aria-hidden="true"><span class="formula">ƒx &nbsp;=SUM(B2:D2)</span></span>
-            <span class="tour">Try demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
+            <span class="tour">Watch demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
           </button>
           <div class="project-copy">
             <div class="project-title"><h3>Gridline</h3><span>Spreadsheet engine</span></div>
             <p>A spreadsheet built from scratch. A formula parser and dependency graph update just the cells affected by an edit.</p>
             <p class="stack">TypeScript · React · Pratt parser</p>
             <div class="links">
-              <button data-show="gridline" type="button" aria-haspopup="dialog">Try demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
+              <button data-show="gridline" type="button" aria-haspopup="dialog">Watch demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
               <a href="https://gridline-pearl.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
               <a href="https://github.com/LovjyotSingh/Gridline">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
             </div>
           </div>
       </article>
       <article class="project" id="offerforge">
-          <button class="art" type="button" data-show="offerforge" aria-label="OfferForge AI — Compare two sample answers" aria-haspopup="dialog">
+          <button class="art" type="button" data-show="offerforge" aria-label="Watch OfferForge AI — Compare two system design answers" aria-haspopup="dialog">
             <span class="product"><img src="assets/offerforge.jpg" width="800" height="503" alt="OfferForge AI home page with the headline: interviews that feel real." loading="lazy" decoding="async"></span>
             <span class="badge" aria-hidden="true"><span class="score">85<small>/100</small></span></span>
-            <span class="tour">Try demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
+            <span class="tour">Watch demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
           </button>
           <div class="project-copy">
             <div class="project-title"><h3>OfferForge AI</h3><span>Interview practice</span></div>
             <p>Practice a role-specific interview, then compare answers and see how each one scores against the rubric.</p>
             <p class="stack">React · Node.js · Gemini · OpenRouter</p>
             <div class="links">
-              <button data-show="offerforge" type="button" aria-haspopup="dialog">Try demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
+              <button data-show="offerforge" type="button" aria-haspopup="dialog">Watch demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
               <a href="https://offer-forge-ai.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
               <a href="https://github.com/LovjyotSingh/OfferForge-AI">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+            </div>
+          </div>
+      </article>
+      <article class="project" id="payloom">
+          <button class="art" type="button" data-show="payloom" aria-label="Watch Payloom — Build a wallet top-up from JSON" aria-haspopup="dialog">
+            <span class="product"><img src="assets/payloom.jpg" width="840" height="473" alt="Payloom wallet demo with a simulated top-up and updated balance." loading="lazy" decoding="async"></span>
+            <span class="tour">Watch demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
+          </button>
+          <div class="project-copy">
+            <div class="project-title"><h3>Payloom</h3><span>Payment pages</span></div>
+            <p>Practice a role-specific interview, then compare answers and see how each one scores against the rubric.</p>
+            <p class="stack">React · TypeScript · JSON</p>
+            <div class="links">
+              <button data-show="payloom" type="button" aria-haspopup="dialog">Watch demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
+              <a href="https://payloom-three.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+              <a href="https://github.com/LovjyotSingh/Payloom">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
             </div>
           </div>
       </article>
@@ -261,30 +277,42 @@
     <dialog class="demo try" id="syncflow-demo" aria-labelledby="syncflow-title">
       <div class="bar-head"><h2 id="syncflow-title">SyncFlow</h2><button type="button" class="exit" aria-label="Close SyncFlow demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
       <div class="contents">
-        <div class="ex" id="sfEx">
-            <div class="ex-body">
-              <div class="ctrl-row">
-                <span class="label wide">Your connection</span>
-                <div class="seg" role="group" aria-label="Your connection" id="sfNet">
-                  <button type="button" data-on="1" aria-pressed="true">Online</button>
-                  <button type="button" data-on="0" aria-pressed="false">Offline</button>
+        <div class="modes" role="group" aria-label="SyncFlow demo">
+          <button type="button" aria-pressed="true" aria-controls="syncflow-tour">Walkthrough</button>
+          <button type="button" aria-pressed="false" aria-controls="syncflow-live">Try editing</button>
+        </div>
+        <div class="ex" id="syncflow-tour">
+          <video controls muted playsinline preload="none" poster="assets/syncflow-poster.jpg" width="1440" height="810" aria-label="SyncFlow walkthrough" aria-describedby="syncflow-note">
+            <source src="assets/syncflow-preview.mp4" type="video/mp4">
+          </video>
+          <p class="ex-note" id="syncflow-note">Asha edits a launch plan offline while Kabir adds a time. This 30-second animation shows how both edits appear on both screens after they reconnect. <a href="assets/syncflow-preview.mp4">Open video</a></p>
+        </div>
+        <div id="syncflow-live" hidden>
+          <div class="ex" id="sfEx">
+              <div class="ex-body">
+                <div class="ctrl-row">
+                  <span class="label wide">Your connection</span>
+                  <div class="seg" role="group" aria-label="Your connection" id="sfNet">
+                    <button type="button" data-on="1" aria-pressed="true">Online</button>
+                    <button type="button" data-on="0" aria-pressed="false">Offline</button>
+                  </div>
+                  <button type="button" class="round end" id="sfPlay">Pause Riya</button>
                 </div>
-                <button type="button" class="round end" id="sfPlay">Pause Riya</button>
+                <div class="panes">
+                  <div class="pane">
+                    <div class="pane-h"><b>Your screen</b><span class="who"><i id="sfYouA" style="--u:var(--c1)" title="You">Y</i><i id="sfRiyaA" style="--u:var(--c2)" title="Riya">R</i></span></div>
+                    <div class="ed"><label class="sr" for="sfA">Your copy of the page</label><textarea id="sfA" name="document" spellcheck="false"></textarea><div class="mirror" id="sfMA" aria-hidden="true"></div></div>
+                  </div>
+                  <div class="pane">
+                    <div class="pane-h"><b>Riya's screen</b><span class="who"><i id="sfYouB" style="--u:var(--c1)" title="You">Y</i><i style="--u:var(--c2)" title="Riya">R</i></span></div>
+                    <div class="ed"><div class="mirror view" id="sfB" role="region" aria-label="Riya's copy of the page"></div></div>
+                  </div>
+                </div>
+                <div class="statusbar"><span>Updates in the log <b id="sfLog">0</b></span><span>Round trip <b id="sfRtt">–</b></span><span>Waiting on your screen <b id="sfQ">0</b></span><span><i class="sdot" id="sfDot"></i><span id="sfState">Both screens match</span></span></div>
               </div>
-              <div class="panes">
-                <div class="pane">
-                  <div class="pane-h"><b>Your screen</b><span class="who"><i id="sfYouA" style="--u:var(--c1)" title="You">Y</i><i id="sfRiyaA" style="--u:var(--c2)" title="Riya">R</i></span></div>
-                  <div class="ed"><label class="sr" for="sfA">Your copy of the page</label><textarea id="sfA" name="document" spellcheck="false"></textarea><div class="mirror" id="sfMA" aria-hidden="true"></div></div>
-                </div>
-                <div class="pane">
-                  <div class="pane-h"><b>Riya's screen</b><span class="who"><i id="sfYouB" style="--u:var(--c1)" title="You">Y</i><i style="--u:var(--c2)" title="Riya">R</i></span></div>
-                  <div class="ed"><div class="mirror view" id="sfB" role="region" aria-label="Riya's copy of the page"></div></div>
-                </div>
-              </div>
-              <div class="statusbar"><span>Updates in the log <b id="sfLog">0</b></span><span>Round trip <b id="sfRtt">–</b></span><span>Waiting on your screen <b id="sfQ">0</b></span><span><i class="sdot" id="sfDot"></i><span id="sfState">Both screens match</span></span></div>
+              <p class="ex-note">Type in your pane while Riya edits hers. Go offline, make a change and reconnect to see the two copies merge. This is a local simulation.</p>
             </div>
-            <p class="ex-note">Type in your pane while Riya edits hers. Go offline, make a change and reconnect to see the two copies merge. This is a local simulation.</p>
-          </div>
+        </div>
         <p class="tech">I wrote a Yjs provider that exchanges updates over HTTP. An append-only Postgres log keeps changes available to teammates who come back online.</p>
         <div class="links">
               <a href="https://syncflow-sss.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
@@ -295,10 +323,22 @@
     <dialog class="demo try" id="gridline-demo" aria-labelledby="gridline-title">
       <div class="bar-head"><h2 id="gridline-title">Gridline</h2><button type="button" class="exit" aria-label="Close Gridline demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
       <div class="contents">
-        <div class="ex">
-            <iframe class="embed" data-src="https://gridline-pearl.vercel.app/?embed" title="Gridline, a working spreadsheet" loading="lazy"></iframe>
-            <p class="ex-note">Change the target in B10 to see dependent cells update. Try adding 10,000 rows.</p>
-          </div>
+        <div class="modes" role="group" aria-label="Gridline demo">
+          <button type="button" aria-pressed="true" aria-controls="gridline-tour">Walkthrough</button>
+          <button type="button" aria-pressed="false" aria-controls="gridline-live">Try the sheet</button>
+        </div>
+        <div class="ex" id="gridline-tour">
+          <video controls muted playsinline preload="none" poster="assets/gridline-poster.jpg" width="1440" height="810" aria-label="Gridline walkthrough" aria-describedby="gridline-note">
+            <source src="assets/gridline-preview.mp4" type="video/mp4">
+          </video>
+          <p class="ex-note" id="gridline-note">This 30-second animation follows the sample sales sheet from a SUM formula to a new target. See which six cells recalculate and how Gridline totals 10,000 rows. <a href="assets/gridline-preview.mp4">Open video</a></p>
+        </div>
+        <div id="gridline-live" hidden>
+          <div class="ex">
+              <iframe class="embed" data-src="https://gridline-pearl.vercel.app/?embed" title="Gridline, a working spreadsheet" loading="lazy"></iframe>
+              <p class="ex-note">Change the target in B10 to see dependent cells update. Try adding 10,000 rows.</p>
+            </div>
+        </div>
         <p class="tech">The virtualized grid renders only visible cells. A dependency graph orders calculations and detects circular references.</p>
         <div class="links">
               <a href="https://gridline-pearl.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
@@ -309,42 +349,80 @@
     <dialog class="demo try" id="offerforge-demo" aria-labelledby="offerforge-title">
       <div class="bar-head"><h2 id="offerforge-title">OfferForge AI</h2><button type="button" class="exit" aria-label="Close OfferForge AI demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
       <div class="contents">
-        <div class="ex">
-            <div class="ex-body">
-              <div class="ctrl-row">
-                <span class="label">Role</span>
-                <div class="seg" role="group" aria-label="Role" id="ofRole"></div>
-                <span class="label end" id="ofMeta"></span>
-              </div>
-              <div class="rounds" id="ofLoop" role="group" aria-label="Interview sections"></div>
-              <div class="qcard"><span class="label" id="ofQn"></span><p class="q" id="ofQ"></p></div>
-              <div class="ans">
-                <div class="ans-h"><span class="label">Candidate's answer</span>
-                  <div class="seg sm" role="group" aria-label="Sample answer" id="ofAns">
-                    <button type="button" data-a="strong" aria-pressed="true">Strong</button>
-                    <button type="button" data-a="weak" aria-pressed="false">Weak</button>
-                  </div></div>
-                <pre id="ofA"></pre>
-              </div>
-              <div class="grade" aria-live="polite">
-                <div><span class="label" id="ofRub"></span><div class="rubric" id="ofBars"></div></div>
-                <div>
-                  <div class="ascore"><b id="ofScore">–</b><small>/100</small><span class="vchip" id="ofVerdict">Grading</span></div>
-                  <div class="fb"><b>What worked</b><span id="ofGood"></span></div>
-                  <div class="fb"><b>To improve</b><span id="ofFix"></span></div>
+        <div class="modes" role="group" aria-label="OfferForge AI demo">
+          <button type="button" aria-pressed="true" aria-controls="offerforge-tour">Walkthrough</button>
+          <button type="button" aria-pressed="false" aria-controls="offerforge-live">Compare answers</button>
+        </div>
+        <div class="ex" id="offerforge-tour">
+          <video controls muted playsinline preload="none" poster="assets/offerforge-poster.jpg" width="1440" height="810" aria-label="OfferForge AI walkthrough" aria-describedby="offerforge-note">
+            <source src="assets/offerforge-preview.mp4" type="video/mp4">
+          </video>
+          <p class="ex-note" id="offerforge-note">Compare two sample answers to the same URL shortener question. This 30-second animation shows how the example scores change from 50 to 80 across four criteria. <a href="assets/offerforge-preview.mp4">Open video</a></p>
+        </div>
+        <div id="offerforge-live" hidden>
+          <div class="ex">
+              <div class="ex-body">
+                <div class="ctrl-row">
+                  <span class="label">Role</span>
+                  <div class="seg" role="group" aria-label="Role" id="ofRole"></div>
+                  <span class="label end" id="ofMeta"></span>
+                </div>
+                <div class="rounds" id="ofLoop" role="group" aria-label="Interview sections"></div>
+                <div class="qcard"><span class="label" id="ofQn"></span><p class="q" id="ofQ"></p></div>
+                <div class="ans">
+                  <div class="ans-h"><span class="label">Candidate's answer</span>
+                    <div class="seg sm" role="group" aria-label="Sample answer" id="ofAns">
+                      <button type="button" data-a="strong" aria-pressed="true">Strong</button>
+                      <button type="button" data-a="weak" aria-pressed="false">Weak</button>
+                    </div></div>
+                  <pre id="ofA"></pre>
+                </div>
+                <div class="grade" aria-live="polite">
+                  <div><span class="label" id="ofRub"></span><div class="rubric" id="ofBars"></div></div>
+                  <div>
+                    <div class="ascore"><b id="ofScore">–</b><small>/100</small><span class="vchip" id="ofVerdict">Grading</span></div>
+                    <div class="fb"><b>What worked</b><span id="ofGood"></span></div>
+                    <div class="fb"><b>To improve</b><span id="ofFix"></span></div>
+                  </div>
+                </div>
+                <div class="report">
+                  <div class="rep-h"><span class="label">Interview report</span><span class="rec" id="ofCall"></span></div>
+                  <div class="rep-rows" id="ofRep"></div>
                 </div>
               </div>
-              <div class="report">
-                <div class="rep-h"><span class="label">Interview report</span><span class="rec" id="ofCall"></span></div>
-                <div class="rep-rows" id="ofRep"></div>
-              </div>
+              <p class="ex-note">Sample answers and scores illustrate the rubric. The live app grades your own answers.</p>
             </div>
-            <p class="ex-note">Sample answers and scores illustrate the rubric. The live app grades your own answers.</p>
-          </div>
+        </div>
         <p class="tech">The server tracks each round and accepts a single submission per question. Seven interview tracks combine coding, systems and behavioral questions.</p>
         <div class="links">
               <a href="https://offer-forge-ai.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
               <a href="https://github.com/LovjyotSingh/OfferForge-AI">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+            </div>
+      </div>
+    </dialog>
+    <dialog class="demo try" id="payloom-demo" aria-labelledby="payloom-title">
+      <div class="bar-head"><h2 id="payloom-title">Payloom</h2><button type="button" class="exit" aria-label="Close Payloom demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+      <div class="contents">
+        <div class="modes" role="group" aria-label="Payloom demo">
+          <button type="button" aria-pressed="true" aria-controls="payloom-tour">Walkthrough</button>
+          <button type="button" aria-pressed="false" aria-controls="payloom-live">Try the wallet</button>
+        </div>
+        <div class="ex" id="payloom-tour">
+          <video controls muted playsinline preload="none" poster="assets/payloom-poster.jpg" width="1440" height="810" aria-label="Payloom walkthrough" aria-describedby="payloom-note">
+            <source src="assets/payloom-preview.mp4" type="video/mp4">
+          </video>
+          <p class="ex-note" id="payloom-note">Follow a JSON config through a wallet top-up, validation and a retry in 30 seconds. This animation uses the mock payment API. No funds move. <a href="assets/payloom-preview.mp4">Open video</a></p>
+        </div>
+        <div id="payloom-live" hidden>
+          <div class="ex">
+              <iframe class="embed" data-src="https://payloom-three.vercel.app/#/pages/wallet-topup" title="Payloom, a simulated wallet top-up" loading="lazy"></iframe>
+              <p class="ex-note">Pick an amount to preview the new balance. This sample uses a mock payment API. Use fictional details only. <a href="https://payloom-three.vercel.app/#/pages/wallet-topup">Open the wallet</a></p>
+            </div>
+        </div>
+        <p class="tech">A registry maps JSON to 25 React components. The runtime checks each config and tracks which fields need to update when an input changes.</p>
+        <div class="links">
+              <a href="https://payloom-three.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+              <a href="https://github.com/LovjyotSingh/Payloom">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
             </div>
       </div>
     </dialog>

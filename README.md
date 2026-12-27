@@ -2,7 +2,7 @@
 
 [Portfolio](https://lovjyotsingh.github.io/) · [Resume](./Lovjyot_Singh_Resume.pdf)
 
-An interactive introduction to [Surge](https://github.com/LovjyotSingh/Surge), [Hooklens](https://github.com/LovjyotSingh/Hooklens), [SyncFlow](https://github.com/LovjyotSingh/SyncFlow), [Gridline](https://github.com/LovjyotSingh/Gridline) and [OfferForge AI](https://github.com/LovjyotSingh/OfferForge-AI).
+An interactive introduction to [Surge](https://github.com/LovjyotSingh/Surge), [Hooklens](https://github.com/LovjyotSingh/Hooklens), [SyncFlow](https://github.com/LovjyotSingh/SyncFlow), [Gridline](https://github.com/LovjyotSingh/Gridline), [OfferForge AI](https://github.com/LovjyotSingh/OfferForge-AI) and [Payloom](https://github.com/LovjyotSingh/Payloom).
 
 ## Interactive portfolio
 
@@ -13,6 +13,7 @@ Click the retro computer, then use the arrows to switch projects. Press Enter to
 - [SyncFlow offline editing](https://lovjyotsingh.github.io/#syncflow-demo)
 - [Gridline spreadsheet](https://lovjyotsingh.github.io/#gridline-demo)
 - [OfferForge sample grading](https://lovjyotsingh.github.io/#offerforge-demo)
+- [Payloom wallet top-up](https://lovjyotsingh.github.io/#payloom-demo)
 
 ## Development
 
