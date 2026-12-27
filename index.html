@@ -30,7 +30,7 @@
   <link rel="stylesheet" href="site.css?v=6">
   <script defer src="demos.js?v=3"></script>
   <script defer src="buyers.js?v=3"></script>
-  <script defer src="site.js?v=6"></script>
+  <script defer src="site.js?v=7"></script>
   <script defer src="studio.js?v=5"></script>
 </head>
 <body id="top">
@@ -111,17 +111,17 @@
           </div>
       </article>
       <article class="project" id="hooklens">
-          <button class="art" type="button" data-show="hooklens" aria-label="Hooklens — Inspect a live webhook" aria-haspopup="dialog">
+          <button class="art" type="button" data-show="hooklens" aria-label="Watch Hooklens — Inspect, verify and replay a webhook" aria-haspopup="dialog">
             <span class="product"><img src="assets/hooklens.jpg" width="800" height="500" alt="Hooklens dashboard with four captured webhooks and a Stripe payment_intent.succeeded event open as formatted JSON." loading="lazy" decoding="async"></span>
-            <span class="badge" aria-hidden="true"><span class="signal">POST &nbsp;/hook <b>200 OK</b></span></span>
-            <span class="tour">Try demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
+            <span class="badge" aria-hidden="true"><span class="signal">POST &nbsp;/test <b>200 OK</b></span></span>
+            <span class="tour">Watch demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
           </button>
           <div class="project-copy">
             <div class="project-title"><h3>Hooklens</h3><span>Webhook inspector</span></div>
             <p>Capture incoming webhooks, check provider signatures and replay requests to find out why an integration broke.</p>
             <p class="stack">Python · FastAPI · PostgreSQL · React</p>
             <div class="links">
-              <button data-show="hooklens" type="button" aria-haspopup="dialog">Try demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
+              <button data-show="hooklens" type="button" aria-haspopup="dialog">Watch demo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z" fill="currentColor" stroke="none"/></svg></button>
               <a href="https://hooklens-black.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
               <a href="https://github.com/LovjyotSingh/Hooklens">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
             </div>
@@ -235,10 +235,22 @@
     <dialog class="demo try" id="hooklens-demo" aria-labelledby="hooklens-title">
       <div class="bar-head"><h2 id="hooklens-title">Hooklens</h2><button type="button" class="exit" aria-label="Close Hooklens demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
       <div class="contents">
-        <div class="ex">
+        <div class="modes" role="group" aria-label="Hooklens demo">
+          <button type="button" aria-pressed="true" aria-controls="hooklens-tour">Walkthrough</button>
+          <button type="button" aria-pressed="false" aria-controls="hooklens-live">Try it live</button>
+        </div>
+        <div id="hooklens-tour" class="ex">
+          <video controls muted playsinline preload="none" poster="assets/hooklens-poster.jpg" width="1440" height="810" aria-label="Hooklens webhook walkthrough" aria-describedby="hooklens-note">
+            <source src="assets/hooklens-preview.mp4" type="video/mp4">
+          </video>
+          <p id="hooklens-note" class="ex-note">This silent 30-second demo follows a signed test request from capture to replay. Inspect the JSON and headers, verify the GitHub signature and see a simulated response. <a href="assets/hooklens-preview.mp4">Open video</a></p>
+        </div>
+        <div id="hooklens-live" hidden>
+          <div class="ex">
             <iframe class="embed" data-src="https://hooklens-black.vercel.app/" title="Hooklens, a working webhook inspector" loading="lazy" allow="clipboard-write"></iframe>
             <p class="ex-note">Create a hook and send a test request to inspect its headers and body. Use sample data in this live demo.</p>
           </div>
+        </div>
         <p class="tech">Signature checks cover GitHub, Stripe, Slack and Shopify. For replays, the server checks every address returned by DNS and pins the connection to the verified IP.</p>
         <div class="links">
               <a href="https://hooklens-black.vercel.app">Live site<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>

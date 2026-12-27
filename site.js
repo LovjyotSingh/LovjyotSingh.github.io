@@ -50,20 +50,21 @@
     })
   }
 
-  const modes=all('.modes button')
   function selectMode(button) {
-    for(const option of modes){
+    const dialog=button.closest('dialog')
+    for(const option of dialog.querySelectorAll('.modes button')){
       option.setAttribute('aria-pressed',String(option===button))
-      document.getElementById(option.getAttribute('aria-controls')).hidden=option!==button
+      const panel=document.getElementById(option.getAttribute('aria-controls'))
+      panel.hidden=option!==button
+      if(panel.hidden) panel.querySelector('video')?.pause()
     }
-    if (button!==modes[0]) $('video').pause()
+    loadFrame(dialog)
   }
-  for(const mode of modes) mode.onclick=()=>selectMode(mode)
+  for(const mode of all('.modes button')) mode.onclick=()=>selectMode(mode)
 
-  function openPanel(dialog,autoplay) {
-    if(dialog.open)return
+  function loadFrame(dialog) {
     const frame=dialog.querySelector('iframe[data-src]')
-    if (frame) {
+    if (frame && !frame.closest('[hidden]')) {
       if(dialog.id==='hooklens-demo' && location.origin!=='https://lovjyotsingh.github.io'){
         const a=document.createElement('a')
         a.href=frame.dataset.src
@@ -77,8 +78,13 @@
         delete frame.dataset.src
       }
     }
+  }
+  function openPanel(dialog,autoplay) {
+    if(dialog.open)return
+    const firstMode=dialog.querySelector('.modes button')
+    if(firstMode) selectMode(firstMode)
+    else loadFrame(dialog)
     const video=dialog.querySelector('video')
-    if(video) selectMode(modes[0])
     dialog.showModal()
     dialog.querySelector('.contents').scrollTop=0
     if(autoplay && video) video.play().catch(()=>{})
