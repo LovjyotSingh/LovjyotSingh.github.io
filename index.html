@@ -27,7 +27,7 @@
   <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/studio/15.webp" as="image">
   <link rel="stylesheet" href="demos.css?v=3">
-  <link rel="stylesheet" href="site.css?v=5">
+  <link rel="stylesheet" href="site.css?v=6">
   <script defer src="demos.js?v=3"></script>
   <script defer src="buyers.js?v=3"></script>
   <script defer src="site.js?v=6"></script>
@@ -94,8 +94,8 @@
       </div>
       <div class="projects" data-layout="gallery">
       <article class="project" id="surge">
-          <button class="art" type="button" data-show="surge" aria-label="Surge — Rotate the venue and pick adjacent seats" aria-haspopup="dialog">
-            <span class="product"><img src="assets/surge.png" width="1440" height="1050" loading="lazy" alt="Surge 3D stage and four selected seats in row B"></span>
+          <button class="art" type="button" data-show="surge" aria-label="Watch Surge — Dubai Comedy Festival Night and 3D seat selection" aria-haspopup="dialog">
+            <span class="product"><img src="assets/surge.png?v=dubai" width="1440" height="810" loading="lazy" alt="Dubai Comedy Festival Night at Mall of the Emirates on the Surge homepage"></span>
             <span class="badge" aria-hidden="true"><span class="stub"><b>SURGE</b><span>Admit one</span><i></i><small>Row B &nbsp; Seat 11</small></span></span>
             <span class="tour">Watch demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></span>
           </button>
@@ -212,7 +212,7 @@
       <div class="bar-head"><h2 id="surge-title">Surge</h2><button type="button" class="exit" aria-label="Close Surge demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
       <div class="contents">
         <div class="modes" role="group" aria-label="Surge demo"><button type="button" aria-pressed="true" aria-controls="walkthrough">Walkthrough</button><button type="button" aria-pressed="false" aria-controls="test-view">Load test</button></div>
-          <div id="walkthrough"><div class="ex"><video controls muted playsinline preload="none" poster="assets/surge.png" aria-label="Silent demo of Surge event browsing and seat selection" aria-describedby="walk"><source src="assets/surge-preview.mp4" type="video/mp4"></video><p id="walk" class="ex-note">The 30-second walkthrough shows the 3D venue, four adjacent seats, a five-minute hold and the local load test. <a href="assets/surge-preview.mp4">Open video</a></p></div></div>
+          <div id="walkthrough"><div class="ex"><video controls muted playsinline preload="none" poster="assets/surge.png?v=dubai" width="1440" height="810" aria-label="Dubai Comedy Festival Night, mobile event discovery and 3D seat selection in Surge" aria-describedby="walk"><source src="assets/surge-preview.mp4?v=dubai" type="video/mp4"></video><p id="walk" class="ex-note">In 30 seconds, follow Dubai Comedy Festival Night from the mobile calendar to four adjacent Gold seats in the 3D venue. The demo also explains the five-minute hold and shows the local load test results. <a href="assets/surge-preview.mp4?v=dubai">Open video</a></p></div></div>
           <div id="test-view" hidden><figure class="scene">
         <canvas id="crowd" width="680" height="565" tabindex="0" aria-label="Surge load test illustration. Drag or use the arrow keys to rotate the buyers." aria-describedby="explanation"></canvas>
         <figcaption>
@@ -225,7 +225,7 @@
           <span id="explanation" aria-live="polite">Each dot represents one simulated buyer.</span>
         </figcaption>
       </figure></div>
-        <p class="tech">Redis places an atomic hold on a seat. A unique constraint in MySQL keeps two orders from buying it. In the <a href="https://github.com/LovjyotSingh/Surge#phase-2-the-10000-buyer-load-test">load test</a>, the system processed 96,075 requests and recorded one buyer error. The demo below shows how people choose seats together.</p>
+        <p class="tech">Redis places an atomic hold on a seat. A unique constraint in MySQL keeps two orders from buying it. In the <a href="https://github.com/LovjyotSingh/Surge#phase-2-the-10000-buyer-load-test">load test</a>, the system processed 96,075 requests and recorded one buyer error. The walkthrough shows how fans choose seats together.</p>
         <div class="links">
               <a href="https://github.com/LovjyotSingh/Surge/blob/main/docs/DESIGN.md">Design doc<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
               <a href="https://github.com/LovjyotSingh/Surge">Source code<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
